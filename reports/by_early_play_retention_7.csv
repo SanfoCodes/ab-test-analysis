@@ -1,0 +1,8 @@
+early_rounds,share_of_players,rate_control,rate_treatment,difference,metric
+0,0.04428,0.00826,0.00632,-0.00194,7-day retention
+1-4,0.1966,0.01199,0.01392,0.00193,7-day retention
+5-9,0.13873,0.02652,0.02448,-0.00204,7-day retention
+10-14,0.08969,0.04991,0.04515,-0.00476,7-day retention
+15-19,0.07144,0.07825,0.07605,-0.0022,7-day retention
+20-24,0.0518,0.10056,0.09469,-0.00587,7-day retention
+25 or more,0.40746,0.40925,0.3998,-0.00945,7-day retention

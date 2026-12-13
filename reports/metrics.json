@@ -1,0 +1,181 @@
+{
+  "players": 90189,
+  "sample_ratio_check": {
+    "control": 44700,
+    "treatment": 45489,
+    "share_control": 0.49563,
+    "chi_square": 6.902,
+    "p_value": 0.008607987810836262,
+    "mismatch": true
+  },
+  "data_checks": {
+    "duplicate_players": 0,
+    "missing_values": 0,
+    "players_with_zero_rounds": 3994,
+    "largest_rounds_values": [
+      2640,
+      2961,
+      49854
+    ],
+    "retained_day7_but_zero_rounds": 29
+  },
+  "effects": {
+    "retention_7": {
+      "rate_control": 0.19020134228187918,
+      "rate_treatment": 0.18200004396667327,
+      "difference": -0.008201298315205913,
+      "relative_change": -0.043119034896460164,
+      "ci_low": -0.013281552418885545,
+      "ci_high": -0.0031210442115262808,
+      "z": -3.164358912748191,
+      "p_value": 0.0015542499756142636,
+      "p_value_holm_adjusted": 0.003108499951228527,
+      "significant_after_adjustment": true
+    },
+    "retention_1": {
+      "rate_control": 0.4481879194630872,
+      "rate_treatment": 0.44228274967574577,
+      "difference": -0.005905169787341458,
+      "relative_change": -0.01317565585974659,
+      "ci_low": -0.012392439449445217,
+      "ci_high": 0.0005820998747623016,
+      "z": -1.7840862247974725,
+      "p_value": 0.07440965529691912,
+      "p_value_holm_adjusted": 0.07440965529691912,
+      "significant_after_adjustment": false
+    }
+  },
+  "sample_ratio_worst_case": {
+    "players_added_to_control_as_not_retained": 789,
+    "rate_control": 0.1869023280353492,
+    "rate_treatment": 0.18200004396667327,
+    "difference": -0.004902284068675933,
+    "relative_change": -0.02622912255939773,
+    "ci_low": -0.00994270640312742,
+    "ci_high": 0.00013813826577555293,
+    "z": -1.9062109681481678,
+    "p_value": 0.056622839780260836
+  },
+  "permutation_test": {
+    "observed_difference": -0.008201298315205913,
+    "p_value": 0.0016,
+    "shuffles": 5000
+  },
+  "bayesian": {
+    "retention_7": {
+      "probability_treatment_worse": 0.999245,
+      "expected_difference": -0.008194196178776925,
+      "credible_low": -0.013276926370040876,
+      "credible_high": -0.003088767747000856
+    },
+    "retention_1": {
+      "probability_treatment_worse": 0.962325,
+      "expected_difference": -0.00589692951764149,
+      "credible_low": -0.01238096249300106,
+      "credible_high": 0.0006017529260549458
+    }
+  },
+  "planning": {
+    "retention_7": {
+      "minimum_detectable_effect": 0.007322661887045199,
+      "players_per_group_to_detect_observed_difference": 35347
+    },
+    "retention_1": {
+      "minimum_detectable_effect": 0.009278960839226046,
+      "players_per_group_to_detect_observed_difference": 111188
+    }
+  },
+  "rounds": {
+    "median_control": 17.0,
+    "median_treatment": 16.0,
+    "all_players": {
+      "mean_control": 52.45626398210291,
+      "mean_treatment": 51.29877552814966,
+      "difference": -1.157488453953249,
+      "ci_low": -4.016744682171856,
+      "ci_high": 0.9977432449190086
+    },
+    "without_the_extreme_player": {
+      "mean_control": 51.342110561757536,
+      "mean_treatment": 51.29877552814966,
+      "difference": -0.04333503360787461,
+      "ci_low": -1.3374419047517652,
+      "ci_high": 1.333628926279857
+    },
+    "rank_test_p_value": 0.05020880772044255,
+    "share_playing_30_or_more_control": 0.37261744966442956,
+    "share_playing_30_or_more_treatment": 0.3652091714480424,
+    "share_playing_40_or_more_control": 0.30348993288590603,
+    "share_playing_40_or_more_treatment": 0.30396359559453934,
+    "of_those_reaching_30_share_reaching_40": {
+      "rate_control": 0.8144812680115274,
+      "rate_treatment": 0.8323000060193824,
+      "difference": 0.01781873800785494,
+      "relative_change": 0.021877406771254007,
+      "ci_low": 0.009625818093594387,
+      "ci_high": 0.026011657922115492,
+      "z": 4.261333381875185,
+      "p_value": 2.032108286997847e-05
+    }
+  },
+  "before_the_gate": {
+    "played_at_least_10_rounds": {
+      "rate_control": 0.6233780760626398,
+      "rate_treatment": 0.6174459759502298,
+      "difference": -0.005932100112410077,
+      "relative_change": -0.009516055087914244,
+      "ci_low": -0.0122664255518489,
+      "ci_high": 0.0004022253270287461,
+      "z": -1.8354246288521632,
+      "p_value": 0.066442797263496
+    },
+    "played_at_least_20_rounds": {
+      "rate_control": 0.4638926174496644,
+      "rate_treatment": 0.4547033348721669,
+      "difference": -0.009189282577497515,
+      "relative_change": -0.01980907268586704,
+      "ci_low": -0.01569400225759811,
+      "ci_high": -0.0026845628973969186,
+      "z": -2.7687795349158577,
+      "p_value": 0.0056266694993480915
+    },
+    "played_at_least_25_rounds": {
+      "rate_control": 0.41205816554809843,
+      "rate_treatment": 0.4029325771065532,
+      "difference": -0.009125588441545207,
+      "relative_change": -0.02214635991840332,
+      "ci_low": -0.015539353561481993,
+      "ci_high": -0.002711823321608421,
+      "z": -2.788627325917905,
+      "p_value": 0.00529319360491054
+    }
+  },
+  "effects_adjusted_for_early_play": {
+    "retention_7": {
+      "difference": -0.0047280262293504065,
+      "ci_low": -0.009214446483796535,
+      "ci_high": -0.00024160597490427774,
+      "z": -2.065513394181914,
+      "p_value": 0.03887444952663954
+    },
+    "retention_1": {
+      "difference": -2.44341072496162e-05,
+      "ci_low": -0.00513654562165256,
+      "ci_high": 0.005087677407153327,
+      "z": -0.009367943181347049,
+      "p_value": 0.9925255720932065
+    }
+  },
+  "per_100k_installs": {
+    "raw": {
+      "change_in_day7_retained_players": -820,
+      "ci_low": -1328,
+      "ci_high": -312
+    },
+    "adjusted_for_early_play": {
+      "change_in_day7_retained_players": -473,
+      "ci_low": -921,
+      "ci_high": -24
+    }
+  }
+}
